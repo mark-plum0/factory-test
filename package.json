@@ -3,10 +3,6 @@
   "private": true,
   "type": "module",
   "scripts": {
-<<<<<<< HEAD
     "test": "node --test"
-=======
-    "test": "node --test test/readme.test.mjs"
->>>>>>> origin/main
   }
 }
