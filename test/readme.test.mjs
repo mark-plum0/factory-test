@@ -18,4 +18,8 @@ describe("README", () => {
     assert.match(readme, /factory/i);
     assert.match(readme, /multiple agents/i);
   });
+
+  it("documents the npm test command", () => {
+    assert.match(readme, /npm test/);
+  });
 });
